@@ -154,6 +154,9 @@ configuration {
       directories-first: true;
       sorting-method:    "name";
   }
+  calc {
+    calc-command: "echo '{result}' | wl-copy";
+  }
 }
 
 @theme "~/.config/rofi/current.rasi"
