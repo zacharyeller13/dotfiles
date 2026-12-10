@@ -5,10 +5,10 @@ data.location=~/.local/share/task
 hooks.location=~/.config/task/hooks
 
 # Color theme (uncomment one to use)
-include default.theme
+#include default.theme
 #include light-16.theme
 #include light-256.theme
-#include bubblegum-256.theme
+include bubblegum-256.theme
 #include dark-16.theme
 #include dark-256.theme
 #include dark-red-256.theme
